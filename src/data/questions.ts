@@ -69,15 +69,15 @@ export const GEOGRAPHY_QUESTIONS: QuizQuestion[] = [
     domain: 'Planet Earth & Maps',
     coordinates: '0.0° N, 20.0° E • Global Grid',
     question:
-      'True or False: Africa is the ONLY continent on Earth that stretches into all four hemispheres (Northern, Southern, Eastern, and Western).',
+      'True or False: The Equator is the line of 0° latitude that divides Earth into the Northern and Southern Hemispheres.',
     options: [
-      'True — Both the Equator and the Prime Meridian pass through Africa',
-      'False — South America and Asia also cover all four hemispheres',
+      'True — The Equator divides Earth into Northern and Southern Hemispheres',
+      'False — The Prime Meridian divides Earth into Northern and Southern Hemispheres',
     ],
     correctIndex: 0,
-    funFactTag: 'Four-Hemisphere Champion',
+    funFactTag: 'The Equator',
     explanation:
-      'True! The Equator (0° latitude) runs horizontally across central Africa, while the Prime Meridian (0° longitude) cuts vertically through West Africa—placing parts of the continent in every single hemisphere.',
+      'True! The Equator is the imaginary line at 0° latitude, halfway between the North and South Poles. The Prime Meridian is the line at 0° longitude.',
     diagramId: 'hemispheres',
   },
   {
